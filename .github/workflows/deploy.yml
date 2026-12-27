@@ -1,4 +1,4 @@
-name: デモを公開する
+name: Deploy demo
 
 on:
   push:
@@ -24,8 +24,6 @@ jobs:
         with:
           repository: tompenguin/kaiten-scroller
       - uses: pnpm/action-setup@v6
-        with:
-          version: 12.16.1
       - uses: actions/setup-node@v7
         with:
           node-version: 26
